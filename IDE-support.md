@@ -55,7 +55,7 @@ Just like you can go to a method definition in Java, you should be able to go to
 
 ## See usages of stepdefs
 
-Just like you can find usages of a method in Java, you should be able to find (Gherkin step) usages of a step definition. Cucumber-JVM already has the ability to create a "database" of steps, step definitions and their usages. See [this example](https://github.com/cucumber/cucumber-jvm/blob/master/picocontainer/src/test/resources/.cucumber/stepdefs.json)
+Just like you can find usages of a method in Java, you should be able to find (Gherkin step) usages of a step definition. Cucumber-JVM already has the ability to create a "database" of steps, step definitions and their usages. See [this example](https://github.com/cucumber/cucumber-jvm/blob/master/picocontainer/src/test/resources/.cucumber/stepdefs.json).
 
 This can be used as the basis for such a feature.
 
