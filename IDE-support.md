@@ -1,5 +1,7 @@
 At the time of this writing (March 2012) Cucumber-JVM isn't natively supported by any IDEs. This page exists primarily to help IDE vendors implement support for it. Consider it a wish-list.
 
+A lot of these features are already implemented in the excellent [RubyMine](http://www.jetbrains.com/ruby/features/ruby_unit_testing.html#Cucumber), but this focuses on Ruby only. We want these great features for Cucumber-JVM, and we want it for Eclipse as well.
+
 ## Run features and scenarios
 
 It's currently possible to run features and scenarios from an IDE via JUnit:
@@ -55,7 +57,7 @@ Just like you can go to a method definition in Java, you should be able to go to
 
 Just like you can find usages of a method in Java, you should be able to find (Gherkin step) usages of a step definition. Cucumber-JVM already has the ability to create a "database" of steps, step definitions and their usages. See [this example](https://github.com/cucumber/cucumber-jvm/blob/master/picocontainer/src/test/resources/.cucumber/stepdefs.json)
 
-This caqn be used as the basis for such a feature.
+This can be used as the basis for such a feature.
 
 ## Don't mark step definitions as "unused"
 
@@ -69,7 +71,7 @@ What [Backend](https://github.com/cucumber/cucumber-jvm/blob/master/core/src/mai
 
 ## Code completion
 
-use stepdefs.json
+When a user edits a gherkin scenario, writing a step should pop up a code completion widget based on the available step definitions (`CTRL-SPACE` in IDEA). Selecting one should fill it in, and the Capture groups should be tabbable, just like they are when doing the same for java methods and their arguments.
 
 ## Stack trace support
 
