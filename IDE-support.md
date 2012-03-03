@@ -2,6 +2,8 @@ At the time of this writing (March 2012) Cucumber-JVM isn't natively supported b
 
 A lot of these features are already implemented in the excellent [RubyMine](http://www.jetbrains.com/ruby/features/ruby_unit_testing.html#Cucumber), but this focuses on Ruby only. We want these great features for Cucumber-JVM - in IntelliJ IDEA and Eclipse!
 
+If you are using IntelliJ IDEA, consider voting for [IDEA-81672](http://youtrack.jetbrains.com/issue/IDEA-81672).
+
 ## Run features and scenarios
 
 It's currently possible to run features and scenarios from an IDE via JUnit:
