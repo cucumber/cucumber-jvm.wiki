@@ -29,7 +29,7 @@ or:
 
 (Actually - this isn't fully implemented yet, but will be before 1.0 - see #160)
 
-A better way would be to open a feature in the IDE, place the cursor on the scenario you want to run, and press a key combination to run it (CTRL-SHIFT-F10 in IDEA for example).
+A better way would be to open a feature in the IDE, place the cursor on the scenario you want to run, and press a key combination to run it (`CTRL-SHIFT-F10` in IDEA for example).
 
 Not only would this not require a JUnit class - it would also render the results in the gherkin source directly (see below).
 
@@ -41,17 +41,31 @@ When a scenario or feature is run in an IDE, results could be displayed simply b
 
 Gherkin source highlighting would make the editing and reading experience much nicer. The [gherkin-syntax-highlighters](https://github.com/cucumber/gherkin-syntax-highlighters) project already supports many systems, but it is a must in an IDE as well.
 
-It should choose the appropriate i18n language based on the ``
+It should choose the appropriate i18n language based on the `#language` header if present. For example, `#language: fr` should highlight French Gherkin keywords. Numbers and quoted strings should probably be highlighted too.
 
 ## Auto formatting
 
-use built-in formatter. Tables.
+The [gherkin](https://github.com/cucumber/gherkin) project has a `PrettyFormatter` class that is used for printing results to the console, but it can also be used in an IDE to format the source. It even formats tables, aligning all columns.
 
 ## Go to step definition
 
+Just like you can go to a method definition in Java, you should be able to go to a step definition from a Gherkin step (`CTRL-B` in IDEA).
+
 ## See usages of stepdefs
 
-use stepdefs.json
+Just like you can find usages of a method in Java, you should be able to find (Gherkin step) usages of a step definition. Cucumber-JVM already has the ability to create a "database" of steps, step definitions and their usages. See [this example](https://github.com/cucumber/cucumber-jvm/blob/master/picocontainer/src/test/resources/.cucumber/stepdefs.json)
+
+This caqn be used as the basis for such a feature.
+
+## Don't mark step definitions as "unused"
+
+A method that isn't explicitly called from anywhere turns up gray in most IDEs. The exception is JUnit test methods, which the IDE understands are "special" since they are called by reflection by JUnit. Step definitions should be treated the same way.
+
+## Create snippets
+
+If a Gherkin step is undefined (no matching step definition), it should be possible to create a step definition with a keystroke (`ALT-ENTER` in IDEA). This should use Cucumber-JVM's [internal](https://github.com/cucumber/cucumber-jvm/tree/master/core/src/main/java/cucumber/runtime/snippets) [utilities](https://github.com/cucumber/cucumber-jvm/blob/master/java/src/main/java/cucumber/runtime/java/JavaSnippet.java) for creating the source snippet, and ask the user in what file it should be placed.
+
+What [Backend](https://github.com/cucumber/cucumber-jvm/blob/master/core/src/main/java/cucumber/runtime/Backend.java) implementation is on the `CLASSPATH` can be used to determine the appropriate programming language for the step definition snippet.
 
 ## Code completion
 
