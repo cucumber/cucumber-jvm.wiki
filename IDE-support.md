@@ -35,6 +35,10 @@ A better way would be to open a feature in the IDE, place the cursor on the scen
 
 Not only would this not require a JUnit class - it would also render the results in the gherkin source directly (see below).
 
+## Better JUnit support
+
+Even if an IDE has native support for running a feature/scenario with a keystroke, it is still practical to have a single JUnit class to run everything. When all scenarios are run and displayed in the JUnit result tree, it should be possible to rerun the failing ones (or perhaps just one of them) by clicking on the failed scenario and choose "run again".
+
 ## Render results in the gherkin source
 
 When a scenario or feature is run in an IDE, results could be displayed simply by colouring gherkin rows red (failed), green (passed), yellow (pending or undefined) or cyan (skipped). For failed scenario there will also be a stack trace, and this could be displayed when the mouse hovers the line - and/or by hitting a key combination.
