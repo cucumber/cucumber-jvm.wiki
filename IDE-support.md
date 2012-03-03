@@ -1,6 +1,6 @@
 At the time of this writing (March 2012) Cucumber-JVM isn't natively supported by any IDEs. This page exists primarily to help IDE vendors implement support for it. Consider it a wish-list.
 
-A lot of these features are already implemented in the excellent [RubyMine](http://www.jetbrains.com/ruby/features/ruby_unit_testing.html#Cucumber), but this focuses on Ruby only. We want these great features for Cucumber-JVM, and we want it for Eclipse as well.
+A lot of these features are already implemented in the excellent [RubyMine](http://www.jetbrains.com/ruby/features/ruby_unit_testing.html#Cucumber), but this focuses on Ruby only. We want these great features for Cucumber-JVM - in IntelliJ IDEA and Eclipse!
 
 ## Run features and scenarios
 
