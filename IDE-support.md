@@ -41,7 +41,7 @@ Even if an IDE has native support for running a feature/scenario with a keystrok
 
 ## Render results in the gherkin source
 
-When a scenario or feature is run in an IDE, results could be displayed simply by colouring gherkin rows red (failed), green (passed), yellow (pending or undefined) or cyan (skipped). For failed scenario there will also be a stack trace, and this could be displayed when the mouse hovers the line - and/or by hitting a key combination.
+When a scenario or feature is run in an IDE, results could be displayed simply by colouring gherkin rows red (failed), green (passed), yellow (pending or undefined) or cyan (skipped). For failed steps there will also be a stack trace, and this could be displayed when the mouse hovers the line - and/or by hitting a keystroke.
 
 ## Syntax highlighting
 
