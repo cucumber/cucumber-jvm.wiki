@@ -29,7 +29,7 @@ or:
 @Cucumber.Options(tags={"@hello"})
 ```
 
-(Actually - this isn't fully implemented yet, but will be before 1.0 - see #160)
+(Actually - this isn't fully implemented yet, but will be before 1.0 - see [#160](https://github.com/cucumber/cucumber-jvm/issues/160))
 
 A better way would be to open a feature in the IDE, place the cursor on the scenario you want to run, and press a key combination to run it (`CTRL-SHIFT-F10` in IDEA for example).
 
