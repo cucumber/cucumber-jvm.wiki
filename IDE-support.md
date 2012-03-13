@@ -38,7 +38,7 @@ STEPS 1 - 3 will be saved so you will not have to repeat them again.
 ###4. Click the "Run" or "Debug" button.
 
 
-##FOR IDEA
+##Running Feature files directly with IDE 
 
 ###There are two possible ways to run the application in IDEA
 
@@ -91,7 +91,7 @@ Then you will be able to debug the test.
    
 If you are using IntelliJ IDEA, consider voting for [IDEA-81672](http://youtrack.jetbrains.com/issue/IDEA-81672).
 
-## Run features and scenarios
+## Run features and scenarios with JUnit
 
 It's currently possible to run features and scenarios from an IDE via JUnit:
 
