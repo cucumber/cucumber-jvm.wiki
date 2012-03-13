@@ -2,6 +2,42 @@ At the time of this writing (March 2012) Cucumber-JVM isn't natively supported b
 
 A lot of these features are already implemented in the excellent [RubyMine](http://www.jetbrains.com/ruby/features/ruby_unit_testing.html#Cucumber), but this focuses on Ruby only. We want these great features for Cucumber-JVM - in IntelliJ IDEA and Eclipse!
 
+## Running Feature files directly with Eclipse:
+ 
+###1: Right click on the feature file and select "Debug As" or "Run As"
+
+Create a new "Java Application" execution.
+  
+###2: Under the "Main" tab....  
+
+**2.1**  It should have your Project name in the "Project:" field.... ***TODO: test replacing with a system prop for the currently select files project****
+**2.2**  Enter "cucumber.cli.Main" without quotes for the "Main class" field..
+
+###3: Under the tab for "Arguments"
+
+**3.1**  For "Program Arguments", enter...
+
+    ${selected_resource_loc}
+    --glue com.your.glue.location
+    --format gherkin.formatter.PrettyFormatter
+
+I hacked the Pretty Formatter to be monochromatic, to work with Eclipse's Console.
+ 
+This will allow any selected feature file to be run, and ensure useful logging is sent to the IDE's console.
+
+**3.2** Under "VM Arguments..."
+    -ea
+    
+if you want to pass in system parameters, do so here: 
+    -DtargetAppType=MobileWebApp
+
+This will turn on java assert() statements, which is need to allow the Then steps to throw assertion exceptions if the code a test is testing is broken.
+
+STEPS 1 - 3 will be saved so you will not have to repeat them again.
+
+###4. Click the "Run" or "Debug" button.
+
+
 If you are using IntelliJ IDEA, consider voting for [IDEA-81672](http://youtrack.jetbrains.com/issue/IDEA-81672).
 
 ## Run features and scenarios
