@@ -38,6 +38,68 @@ STEPS 1 - 3 will be saved so you will not have to repeat them again.
 ###4. Click the "Run" or "Debug" button.
 
 
+##FOR IDEA
+
+###There are two possible ways to run the application in IDEA
+
+1. One is running the selected feature file via an "external tool", that tool happens to be java... more in a second.
+2. The other way is run the the test as via a main method with run/debug as application functionality.
+
+###The trade offs:
+
+* When running an external tool you can not (easily) debug the test.
+* When running as a java main method you will have to type in the feature file name... very annoying.
+
+**Recommendation:** run as an external tool when running tests, and debug as a main method application as your about to go through a very annoying process anyway.
+
+Configuring External tool execution in IDEA:
+
+1. Open "Settings"
+2. Under "External Tools" menu
+3. Click "add"
+4. On the "Edit Tool" enter the following values with out quotes for each field
+    * **Name:**  "Run"
+    * **Group:** "Cucumber"
+    * **Description:** "Cucumber"
+    * **Program:**  "$JDKPath$/bin/java"  (reverse the slashes on windows, maybe leave quotes if spaces in path)
+    * **Parameters:** "-cp $Classpath$:$OutputPath$ cucumber.cli.Main $FilePath$ --glue your.glue.path --format gherkin.formatter.PrettyFormatter" (replace : with ; on windows and add "" around $Classpath$:$OutputPath$)
+    * **Working Directory:** "$ModuleFileDir$/target" (reverse the slash on windows)
+5. Press Save
+
+	Now you can right click on any *.feature file and click on the "Cucumber" -> "Run" menu and you will run that test.
+
+ 
+Configuring Application run in IDEA:
+
+	Under the "Run" menu select "Edit Configuration..."
+   
+	On the "Run/Debug Window"
+   
+	Cick the "+" button and select "Application"
+   
+	For the following field the the values without quotes
+   
+		Name: "Cucumber"
+   		Main method: "cucumber.cli.Main"
+   		VM Options: "-ea"
+   		Program Arguments: "$FilePath$ --glue com.hotwire --format gherkin.formatter.MonoPrettyFormatter"
+   		Working Directory: "$MODULE_DIR$/target/" (reverse the slashes on windows)
+   		Use classpath of Module:  Make sure your module is selected...
+
+   if you want to run mobile tests also pass in -DtargetAppType=MobileWebApp in VM Arguments.
+   
+   Now here is the problem:
+   
+   You will have to replace the $FilePath$ with the actual full path of your feature file.
+   
+   Then you will be able to debug the test.
+   
+   Sorry for the inconvenience in debugging, blame IDEA, or switch to Eclipse.... though IDEA is working on a plugin for cucumber-jvm.
+    
+ 
+
+
+
 If you are using IntelliJ IDEA, consider voting for [IDEA-81672](http://youtrack.jetbrains.com/issue/IDEA-81672).
 
 ## Run features and scenarios
