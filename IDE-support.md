@@ -82,9 +82,9 @@ STEPS 1 - 3 will be saved so you will not have to repeat them again.
     * **Working Directory:** "$MODULE_DIR$/target/" (reverse the slashes on windows)
     * **Use classpath of Module:** Make sure your module is selected...
 
-You may also pass system properties in the VM Arguements section with -DtargetAppType=MobileWebApp
+You may also pass system properties in the VM Arguements section with -D parameters like -DtargetAppType=MobileWebApp
    
-####Now here is the problem:  
+#####The problem with this approach:  
 You will have to replace the $FilePath$ with the actual full path of your feature file.
 
 Then you will be able to debug the test.
