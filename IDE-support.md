@@ -38,7 +38,7 @@ STEPS 1 - 3 will be saved so you will not have to repeat them again.
 ###4. Click the "Run" or "Debug" button.
 
 
-##Running Feature files directly with IDE 
+##Running Feature files directly with IDEA
 
 ###There are two possible ways to run the application in IDEA
 
