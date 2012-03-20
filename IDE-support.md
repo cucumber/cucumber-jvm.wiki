@@ -23,6 +23,8 @@ Create a new "Java Application" execution.
 
 I hacked the Pretty Formatter to be monochromatic, to work with Eclipse's Console.  Extended it and change the constructor... done, until a better solution is developed.
  
+For linux/unix/mac people: http://stackoverflow.com/questions/6286701/an-eclipse-console-view-that-respects-ansi-color-codes
+
 This will allow any selected feature file to be run, and ensure useful logging is sent to the IDE's console.
 
 **3.2** Under "VM Arguments..."
