@@ -10,7 +10,7 @@ Create a new "Java Application" execution.
   
 ###2: Under the "Main" tab....  
 
-**2.1**  It should have your Project name in the "Project:" field.... ***TODO: test replacing with a system prop for the currently select files project****
+**2.1**  It should have your Project name in the "Project:" field.... ***TODO: test replacing with a system prop for the currently selected files project****
 **2.2**  Enter "cucumber.cli.Main" without quotes for the "Main class" field..
 
 ###3: Under the tab for "Arguments"
@@ -21,14 +21,16 @@ Create a new "Java Application" execution.
     --glue com.your.glue.location
     --format gherkin.formatter.PrettyFormatter
 
-I hacked the Pretty Formatter to be monochromatic, to work with Eclipse's Console.
+I hacked the Pretty Formatter to be monochromatic, to work with Eclipse's Console.  Extended it and change the constructor... done, until a better solution is developed.
  
 This will allow any selected feature file to be run, and ensure useful logging is sent to the IDE's console.
 
 **3.2** Under "VM Arguments..."
+
     -ea
     
 if you want to pass in system parameters, do so here: 
+
     -DtargetAppType=MobileWebApp
 
 This will turn on java assert() statements, which is need to allow the Then steps to throw assertion exceptions if the code a test is testing is broken.
