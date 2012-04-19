@@ -20,12 +20,10 @@ Create a new "Java Application" execution.
     ${selected_resource_loc}
     --glue com.your.glue.location
     --format gherkin.formatter.PrettyFormatter
-
-I hacked the Pretty Formatter to be monochromatic, to work with Eclipse's Console.  Extended it and change the constructor... done, until a better solution is developed.
- 
-For linux/unix/mac people: http://stackoverflow.com/questions/6286701/an-eclipse-console-view-that-respects-ansi-color-codes
+    --monochrome
 
 This will allow any selected feature file to be run, and ensure useful logging is sent to the IDE's console.
+Note that Eclipse's console does not support ANSI color (and delete prior line) console colors.
 
 **3.2** Under "VM Arguments..."
 
@@ -121,8 +119,6 @@ or:
 @RunWith(Cucumber.class)
 @Cucumber.Options(tags={"@hello"})
 ```
-
-(Actually - this isn't fully implemented yet, but will be before 1.0 - see [#160](https://github.com/cucumber/cucumber-jvm/issues/160))
 
 A better way would be to open a feature in the IDE, place the cursor on the scenario you want to run, and press a key combination to run it (`CTRL-SHIFT-F10` in IDEA for example).
 
