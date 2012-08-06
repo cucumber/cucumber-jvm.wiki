@@ -19,7 +19,7 @@ Create a new "Java Application" execution.
 
     ${selected_resource_loc}
     --glue com.your.glue.location
-    --format gherkin.formatter.PrettyFormatter
+    --format pretty
     --monochrome
 
 This will allow any selected feature file to be run, and ensure useful logging is sent to the IDE's console.
