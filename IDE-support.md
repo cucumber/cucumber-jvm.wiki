@@ -1,3 +1,5 @@
+For a list of features and what IDEs support which ones, see [this public google spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0ArGwt1TE9pirdFE1UDd4UmI5U0RYdEdkbVVlWmxHZXc#gid=0)
+
 At the time of this writing (30 October 2012) Cucumber-JVM is natively supported by IDEA IntelliJ 12.
 It works only on pre-1.1.1 versions of cucumber-jvm though, due to api having been moved around in 1.1.1.
 
@@ -124,51 +126,3 @@ or:
 ```
 
 A better way would be to open a feature in the IDE, place the cursor on the scenario you want to run, and press a key combination to run it (`CTRL-SHIFT-F10` in IDEA for example).
-
-Not only would this not require a JUnit class - it would also render the results in the gherkin source directly (see below).
-
-## Better JUnit support
-
-Even if an IDE has native support for running a feature/scenario with a keystroke, it is still practical to have a single JUnit class to run everything. When all scenarios are run and displayed in the JUnit result tree, it should be possible to rerun the failing ones (or perhaps just one of them) by clicking on the failed scenario and choose "run again".
-
-## Render results in the gherkin source
-
-When a scenario or feature is run in an IDE, results could be displayed simply by colouring gherkin rows red (failed), green (passed), yellow (pending or undefined) or cyan (skipped). For failed steps there will also be a stack trace, and this could be displayed when the mouse hovers the line - and/or by hitting a keystroke.
-
-## Syntax highlighting
-
-Gherkin source highlighting would make the editing and reading experience much nicer. The [gherkin-syntax-highlighters](https://github.com/cucumber/gherkin-syntax-highlighters) project already supports many systems, but it is a must in an IDE as well.
-
-It should choose the appropriate i18n language based on the `#language` header if present. For example, `#language: fr` should highlight French Gherkin keywords. Numbers and quoted strings should probably be highlighted too.
-
-## Auto formatting
-
-The [gherkin](https://github.com/cucumber/gherkin) project has a `PrettyFormatter` class that is used for printing results to the console, but it can also be used in an IDE to format the source. It even formats tables, aligning all columns.
-
-## Go to step definition
-
-Just like you can go to a method definition in Java, you should be able to go to a step definition from a Gherkin step (`CTRL-B` in IDEA).
-
-## See usages of stepdefs
-
-Just like you can find usages of a method in Java, you should be able to find (Gherkin step) usages of a step definition. Cucumber-JVM already has the ability to create a "database" of steps, step definitions and their usages. See [this example](https://github.com/cucumber/cucumber-jvm/blob/master/picocontainer/src/test/resources/.cucumber/stepdefs.json).
-
-This can be used as the basis for such a feature.
-
-## Don't mark step definitions as "unused"
-
-A method that isn't explicitly called from anywhere turns up gray in most IDEs. The exception is JUnit test methods, which the IDE understands are "special" since they are called by reflection by JUnit. Step definitions should be treated the same way.
-
-## Create snippets
-
-If a Gherkin step is undefined (no matching step definition), it should be possible to create a step definition with a keystroke (`ALT-ENTER` in IDEA). This should use Cucumber-JVM's [internal](https://github.com/cucumber/cucumber-jvm/tree/master/core/src/main/java/cucumber/runtime/snippets) [utilities](https://github.com/cucumber/cucumber-jvm/blob/master/java/src/main/java/cucumber/runtime/java/JavaSnippet.java) for creating the source snippet, and ask the user in what file it should be placed.
-
-What [Backend](https://github.com/cucumber/cucumber-jvm/blob/master/core/src/main/java/cucumber/runtime/Backend.java) implementation is on the `CLASSPATH` can be used to determine the appropriate programming language for the step definition snippet.
-
-## Code completion
-
-When a user edits a gherkin scenario, writing a step should pop up a code completion widget based on the available step definitions (`CTRL-SPACE` in IDEA). Selecting one should fill it in, and the Capture groups should be tabbable, just like they are when doing the same for java methods and their arguments.
-
-## Stack trace support
-
-When a step fails with an exception, Cucumber-JVM will add a stack trace frame pointing to the failing gherkin step. It should be possible to click on this frame in the IDE and go to the source line.
