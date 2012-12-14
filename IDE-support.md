@@ -1,8 +1,6 @@
 For a list of features and what IDEs support which ones, see [this public google spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0ArGwt1TE9pirdFE1UDd4UmI5U0RYdEdkbVVlWmxHZXc#gid=0).
 
 At the time of this writing (30 October 2012) Cucumber-JVM is natively supported by IDEA IntelliJ 12.
-It works only on pre-1.1.1 versions of cucumber-jvm though, due to api having been moved around in 1.1.1.
-You can vote for [this ticket](http://youtrack.jetbrains.com/issue/RUBY-12379) for cucumber-jvm 1.1.1 support in IntelliJ 12.
 
 Please file bugs and feature requests in the `Ruby` project and `Cucumber` component at [youtrack.jetbrains.com](http://youtrack.jetbrains.com/).
 
