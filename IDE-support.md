@@ -46,7 +46,7 @@ STEPS 1 - 3 will be saved so you will not have to repeat them again.
 ###4. Click the "Run" or "Debug" button.
 
 
-##Running Feature files directly with IDEA
+##Running Feature files directly with IDEA (up to IntelliJ 11, since IntelliJ 12 supports cucumber-jvm natively)
 
 ###There are two possible ways to run the application in IDEA
 
