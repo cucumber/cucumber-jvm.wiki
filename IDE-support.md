@@ -1,10 +1,8 @@
 For a list of features and what IDEs support which ones, see [this public google spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0ArGwt1TE9pirdFE1UDd4UmI5U0RYdEdkbVVlWmxHZXc#gid=0).
 
-At the time of this writing (30 October 2012) Cucumber-JVM is natively supported by IDEA IntelliJ 12.
+At the time of this writing (30 October 2012) Cucumber-JVM is natively supported by [IDEA IntelliJ 12](http://www.jetbrains.com/idea/).
 
-Please file bugs and feature requests in the `Ruby` project and `Cucumber` component at [youtrack.jetbrains.com](http://youtrack.jetbrains.com/).
-
-(The reason for the `Ruby` project is that IDEA's Cucumber support was initially developed by the RubyMine team).
+Please file bugs and feature requests in the `Ruby` project and `Cucumber` component at [youtrack.jetbrains.com](http://youtrack.jetbrains.com/). (The reason for the `Ruby` project is that IDEA's Cucumber support was initially developed by the RubyMine team).
 
 This page exists primarily to help IDE vendors implement support for it. Consider it a wish-list.
 
