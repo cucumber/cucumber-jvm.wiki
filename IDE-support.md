@@ -18,6 +18,7 @@ Create a new "Java Application" execution.
 
 **2.1**  It should have your Project name in the "Project:" field.... ***TODO: test replacing with a system prop for the currently selected files project****
 **2.2**  Enter "cucumber.cli.Main" without quotes for the "Main class" field..
+*** TODO: cucumber.cli.Main no longer exists, replace with correct class***
 
 ###3: Under the tab for "Arguments"
 
