@@ -17,8 +17,7 @@ Create a new "Java Application" execution.
 ###2: Under the "Main" tab....  
 
 **2.1**  It should have your Project name in the "Project:" field.... ***TODO: test replacing with a system prop for the currently selected files project****
-**2.2**  Enter "cucumber.cli.Main" without quotes for the "Main class" field..
-*** TODO: cucumber.cli.Main no longer exists, replace with correct class***
+**2.2**  Enter "cucumber.api.cli.Main" without quotes for the "Main class" field..
 
 ###3: Under the tab for "Arguments"
 
@@ -71,7 +70,7 @@ STEPS 1 - 3 will be saved so you will not have to repeat them again.
     * **Group:** "Cucumber"
     * **Description:** "Cucumber"
     * **Program:**  "$JDKPath$/bin/java"  (reverse the slashes on windows, maybe leave quotes if spaces in path)
-    * **Parameters:** "-cp $Classpath$:$OutputPath$ cucumber.cli.Main $FilePath$ --glue your.glue.path --format gherkin.formatter.PrettyFormatter" (replace : with ; on windows and add "" around $Classpath$:$OutputPath$)
+    * **Parameters:** "-cp $Classpath$:$OutputPath$ cucumber.api.cli.Main $FilePath$ --glue your.glue.path --format gherkin.formatter.PrettyFormatter" (replace : with ; on windows and add "" around $Classpath$:$OutputPath$)
     * **Working Directory:** "$ModuleFileDir$/target" (reverse the slash on windows)
 5. Press Save
 
@@ -85,7 +84,7 @@ STEPS 1 - 3 will be saved so you will not have to repeat them again.
 3. Cick the "+" button and select "Application"
 4. For the following field the the values without quotes
     * **Name:** "Cucumber"
-    * **Main method:** "cucumber.cli.Main"
+    * **Main method:** "cucumber.api.cli.Main"
     * **VM Options:** "-ea"
     * **Program Arguments:** "$FilePath$ --glue com.your.gluecode.path --format gherkin.formatter.PrettyFormatter"
     * **Working Directory:** "$MODULE_DIR$/target/" (reverse the slashes on windows)
