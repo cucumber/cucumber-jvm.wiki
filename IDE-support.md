@@ -25,7 +25,7 @@ Create a new "Java Application" execution.
 
     ${selected_resource_loc}
     --glue com.your.glue.location
-    --format pretty
+    --plugin pretty
     --monochrome
 
 This will allow any selected feature file to be run, and ensure useful logging is sent to the IDE's console.
