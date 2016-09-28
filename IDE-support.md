@@ -58,7 +58,7 @@ STEPS 1 - 3 will be saved so you will not have to repeat them again.
 * When running an external tool you can not (easily) debug the test.
 * When running as a java main method you will have to type in the feature file name... very annoying.
 
-**Recommendation:** run as an external tool when running tests, and debug as a main method application as your about to go through a very annoying process anyway.
+**Recommendation:** run as an external tool when running tests, and debug as a main method application as you're about to go through a very annoying process anyway.
 
 ####Configuring External tool execution in IDEA:
 
